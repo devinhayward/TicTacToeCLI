@@ -1,0 +1,15 @@
+/Users/devinhayward/Desktop/TicTacToeCLI/TicTacToeCLI/Sources/TicTacToeCLI/TicTacToeCLI.swift:35:43: error: value of type 'String' has no member 'trimmingCharacters'
+ 33 |             print("Player \(currentPlayer.rawValue), choose a cell (1-9): ", terminator: "")
+ 34 | 
+ 35 |             guard let input = readLine()?.trimmingCharacters(in: .whitespacesAndNewlines), !input.isEmpty else {
+    |                                           `- error: value of type 'String' has no member 'trimmingCharacters'
+ 36 |                 print("Please enter a number between 1 and 9.")
+ 37 |                 continue
+
+/Users/devinhayward/Desktop/TicTacToeCLI/TicTacToeCLI/Sources/TicTacToeCLI/TicTacToeCLI.swift:35:67: error: cannot infer contextual base in reference to member 'whitespacesAndNewlines'
+ 33 |             print("Player \(currentPlayer.rawValue), choose a cell (1-9): ", terminator: "")
+ 34 | 
+ 35 |             guard let input = readLine()?.trimmingCharacters(in: .whitespacesAndNewlines), !input.isEmpty else {
+    |                                                                   `- error: cannot infer contextual base in reference to member 'whitespacesAndNewlines'
+ 36 |                 print("Please enter a number between 1 and 9.")
+ 37 |                 continue
