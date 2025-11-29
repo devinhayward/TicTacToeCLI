@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:TicTacToeCLI}",
+            "name": "Debug TicTacToeCLI",
+            "target": "TicTacToeCLI",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug TicTacToeCLI"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:TicTacToeCLI}",
+            "name": "Release TicTacToeCLI",
+            "target": "TicTacToeCLI",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release TicTacToeCLI"
+        }
+    ]
+}
